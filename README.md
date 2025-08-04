@@ -1,4 +1,4 @@
-Handwritten Digit Recognition with PyTorch (MNIST)
+#Handwritten Digit Recognition with PyTorch (MNIST)
 This project demonstrates a proof-of-concept Optical Character Recognition (OCR) system using deep learning. The goal was to classify handwritten digits using the MNIST dataset, simulating an early prototype of a more complex handwritten character recognition system.
 
 The entire process—from data preprocessing to model design, training, evaluation, and saving the trained model—was implemented using PyTorch in a Jupyter Notebook environment.
